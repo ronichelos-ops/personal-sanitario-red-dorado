@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Validación de Personal Sanitario</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eaf2f5, #dfe8ec);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.tarjeta{
+    width: 900px;
+    max-width:95%;
+    background:#ffffff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 12px 40px rgba(0,0,0,0.20);
+    border:4px solid #0e5d66;
+}
+
+.encabezado{
+    background:linear-gradient(135deg,#0B4F8A,#0E5D66);
+    padding:40px 20px;
+    text-align:center;
+}
+
+.logo{
+    width:370px;
+    margin-bottom:10px;
+}
+
+.titulo{
+    color:white;
+    font-size:2.7rem;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.subtitulo{
+    color:#d9f1f4;
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+.contenido{
+    padding:50px 40px;
+    text-align:center;
+}
+
+.check-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.check{
+    width:130px;
+    height:130px;
+    background:#12a150;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 6px 20px rgba(18,161,80,0.35);
+    border:6px solid #ffffff;
+}
+
+.check::before{
+    content:"✔";
+    color:white;
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.estado{
+    color:#0f8f47;
+    font-size:2rem;
+    font-weight:bold;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.mensaje{
+    font-size:2rem;
+    color:#143c54;
+    line-height:1.5;
+    font-weight:bold;
+}
+
+.destacado{
+    color:#0B4F8A;
+}
+
+.red{
+    margin-top:30px;
+    padding:20px;
+    background:#f2f8fa;
+    border-left:8px solid #0E5D66;
+    border-radius:12px;
+    font-size:1.8rem;
+    font-weight:bold;
+    color:#0E5D66;
+}
+
+.sello{
+    display:inline-block;
+    margin-top:30px;
+    background:#0B4F8A;
+    color:white;
+    padding:16px 35px;
+    border-radius:12px;
+    font-size:1.1rem;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.pie{
+    background:#f4f7f8;
+    text-align:center;
+    padding:18px;
+    color:#5f6b72;
+    font-size:1rem;
+}
+
+@media(max-width:768px){
+
+    .titulo{
+        font-size:1.7rem;
+    }
+
+    .mensaje{
+        font-size:1.4rem;
+    }
+
+    .red{
+        font-size:1.3rem;
+    }
+
+    .logo{
+        width:250px;
+    }
+
+    .check{
+        width:100px;
+        height:100px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="tarjeta">
+
+    <div class="encabezado">
+
+        <img src="logo_salud.png" alt="Logo Salud"
+        class="logo">
+
+        <div class="titulo">
+            Personal Sanitario Registrado
+        </div>
+
+        <div class="subtitulo">
+            Sistema de Validación Institucional
+        </div>
+
+    </div>
+
+    <div class="contenido">
+
+        <div class="check-container">
+            <div class="check"></div>
+        </div>
+
+        <div class="estado">
+            Personal Verificado
+        </div>
+
+        <div class="mensaje">
+            EL PRESENTE PERSONAL SANITARIO SE
+            ENCUENTRA <span class="destacado">
+            REGISTRADO, VALIDADO Y AUTORIZADO
+            </span> PARA EL EJERCICIO DE SUS
+            FUNCIONES
+        </div>
+
+        <div class="red">
+            RED DE SALUD EL DORADO
+        </div>
+
+        <div class="sello">
+            VALIDACIÓN OFICIAL INSTITUCIONAL
+        </div>
+
+    </div>
+
+    <div class="pie">
+        Documento digital de validación • Dirección Regional de Salud
+    </div>
+
+</div>
+
+</body>
+</html>
